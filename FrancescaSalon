@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francesca & Co. Salon</title>
+
+<style>
+:root {
+    --primary: #c59d5f;
+    --dark: #111;
+    --light: #ffffff;
+    --bg: #fafafa;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: #333;
+    transition: 0.3s;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.hero button {
+    background: var(--primary);
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* BUTTON */
+.toggle {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: var(--primary);
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleDark()">🌙</button>
+
+<header>
+    <h1>Francesca & Co. Salon</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Where Beauty Meets Community</h2>
+    <p>Kenosha’s go-to salon experience</p>
+    <button onclick="window.open('https://www.vagaro.com/', '_blank')">
+        Book Appointment
+    </button>
+</div>
+
+<section id="about">
+    <h2>About</h2>
+    <p>
+        Francesca & Co. Salon is a locally owned Kenosha salon focused on
+        personalized service, creativity, and community. Our independent stylists
+        work together to give every client a unique, confidence-boosting experience.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+    <div class="services">
+        <div class="card">Haircuts & Styling</div>
+        <div class="card">Color & Highlights</div>
+        <div class="card">Extensions</div>
+        <div class="card">Waxing & Brows</div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Our Work</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Visit Us</h2>
+    <p>5700 7th Ave, Kenosha, WI</p>
+    <p>(262) 653-0867</p>
+    <p>lamodadifrancesca@yahoo.com</p>
+
+    <h3>Hours</h3>
+    <p>Mon–Wed: 9:30–7</p>
+    <p>Thurs: 9:30–7:30</p>
+    <p>Fri: 9:30–Late</p>
+    <p>Sat: Morning</p>
+    <p>Sun: Closed</p>
+</section>
+
+<footer>
+    <p>© 2026 Francesca & Co. Salon</p>
+</footer>
+
+<script>
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
